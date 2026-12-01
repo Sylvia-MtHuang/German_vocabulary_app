@@ -29,6 +29,11 @@ const CHINESE_UI = {
   "New session": "开始新一组",
   "Choose how many words to study": "选择本次学习的单词数量",
   "Choose word count": "选择单词数量",
+  "Custom": "自定义",
+  "All": "全部",
+  "All ({count})": "全部（{count}）",
+  "Number of words": "单词数量",
+  "Number of words (1–{count})": "单词数量（1–{count}）",
   "Start studying": "开始学习",
   "Browse cards": "纯学习：浏览卡片",
   "Next card": "下一张",
@@ -508,6 +513,7 @@ function createDefaultState() {
   return {
     selectedWordbookId: "custom",
     selectedCount: 10,
+    customCount: "",
     streak: 0,
     records: {}
   };
@@ -691,7 +697,8 @@ const BUILT_IN_MEMORY_AIDS = {
 let state = loadState();
 let session = [];
 let cardOnly = false;
-let cardOnlyTotal = 0;
+let sessionTotal = 0;
+let wordbookLoadId = 0;
 let browseHistory = [];
 let currentItem = null;
 let locked = false;
@@ -715,6 +722,10 @@ const studyView = document.querySelector("#studyView");
 const wordbookPicker = document.querySelector("#wordbookPicker");
 const wordbookSummary = document.querySelector("#wordbookSummary");
 const countPicker = document.querySelector("#countPicker");
+const allCountOption = document.querySelector("#allCountOption");
+const customCountField = document.querySelector("#customCountField");
+const customCountLabel = document.querySelector("#customCountLabel");
+const customCountInput = document.querySelector("#customCount");
 const startButton = document.querySelector("#startButton");
 const browseButton = document.querySelector("#browseButton");
 const backButton = document.querySelector("#backButton");
@@ -871,7 +882,10 @@ async function loadUnitWords(wordbook) {
 }
 
 async function loadSelectedWordbook() {
+  const loadId = ++wordbookLoadId;
   const wordbook = getSelectedWordbook();
+  WORDS = [];
+  updateCountLimit();
   startButton.disabled = true;
   browseButton.disabled = true;
   setText(startButton, "Loading wordbook...");
@@ -880,6 +894,7 @@ async function loadSelectedWordbook() {
   try {
     const units = wordbook.aggregate ? getCustomUnits() : [wordbook];
     const results = await Promise.allSettled(units.map(loadUnitWords));
+    if (loadId !== wordbookLoadId) return;
     WORDS = results.flatMap((result) => result.status === "fulfilled" ? result.value : []);
     applyCustomTranslations(WORDS);
     pruneOldRecords();
@@ -896,10 +911,13 @@ async function loadSelectedWordbook() {
     renderWordbookSummary();
     renderStats();
   } catch {
+    if (loadId !== wordbookLoadId) return;
     WORDS = [];
     setText(startButton, "Wordbook missing");
     setText(wordbookSummary, "Could not load {title}.", {title: wordbook.title});
     renderStats();
+  } finally {
+    if (loadId === wordbookLoadId) updateCountLimit();
   }
 }
 
@@ -1342,6 +1360,13 @@ function startSession(browse = false) {
     return;
   }
 
+  let count = state.selectedCount;
+  if (count === "all") count = WORDS.length;
+  if (count === "custom") {
+    if (!customCountInput.reportValidity()) return;
+    count = customCountInput.valueAsNumber;
+  }
+
   failedQuizImages.clear();
   cardOnly = browse;
   resetButton.classList.toggle("hidden", cardOnly);
@@ -1349,11 +1374,11 @@ function startSession(browse = false) {
   if (cardOnly) state.records = JSON.parse(JSON.stringify(originalRecords));
   let words;
   try {
-    words = pickSessionWords(state.selectedCount);
+    words = pickSessionWords(count);
   } finally {
     if (cardOnly) state.records = originalRecords;
   }
-  cardOnlyTotal = words.length;
+  sessionTotal = words.length;
   browseHistory = [];
   currentItem = null;
   session = words.map((word) => ({
@@ -2327,7 +2352,7 @@ function goHome() {
 }
 
 function updateProgress(done = false) {
-  const total = cardOnly ? cardOnlyTotal : state.selectedCount;
+  const total = sessionTotal;
   const remainingUnique = new Set(session.map((item) => recordKey(item.word))).size + (currentItem && !done ? 1 : 0);
   const completed = done ? total : Math.max(0, total - Math.min(total, remainingUnique));
   const percent = total ? Math.round((completed / total) * 100) : 0;
@@ -2354,10 +2379,20 @@ function renderStats() {
 
 function syncCountPicker() {
   countPicker.querySelectorAll(".count-option").forEach((option) => {
-    const selected = Number(option.dataset.count) === state.selectedCount;
+    const selected = option.dataset.count === String(state.selectedCount);
     option.classList.toggle("is-selected", selected);
     option.setAttribute("aria-checked", String(selected));
   });
+  customCountField.classList.toggle("hidden", state.selectedCount !== "custom");
+  customCountInput.value = state.customCount;
+}
+
+function updateCountLimit() {
+  const count = WORDS.length;
+  allCountOption.disabled = count === 0;
+  setText(allCountOption, count ? "All ({count})" : "All", {count});
+  customCountInput.max = String(count);
+  setText(customCountLabel, count ? "Number of words (1–{count})" : "Number of words", {count});
 }
 
 function syncWordbookPicker() {
@@ -2468,14 +2503,21 @@ document.querySelector("#languageSwitcher").addEventListener("click", (event) =>
 
 countPicker.addEventListener("click", (event) => {
   const button = event.target.closest(".count-option");
-  if (!button) return;
-  state.selectedCount = Number(button.dataset.count);
-  countPicker.querySelectorAll(".count-option").forEach((option) => {
-    const selected = option === button;
-    option.classList.toggle("is-selected", selected);
-    option.setAttribute("aria-checked", String(selected));
-  });
+  if (!button || button.disabled) return;
+  const {count} = button.dataset;
+  state.selectedCount = count === "custom" || count === "all" ? count : Number(count);
+  syncCountPicker();
+  if (count === "custom") customCountInput.focus();
   saveState();
+});
+
+customCountInput.addEventListener("change", () => {
+  state.customCount = customCountInput.value;
+  saveState();
+});
+
+customCountInput.addEventListener("keydown", (event) => {
+  if (event.key === "Enter") startButton.click();
 });
 
 wordbookPicker.addEventListener("click", async (event) => {

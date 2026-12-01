@@ -352,9 +352,31 @@ h2 {
 
 .count-picker {
   display: grid;
-  grid-template-columns: repeat(5, minmax(48px, 1fr));
+  grid-template-columns: repeat(10, minmax(0, 1fr));
   gap: 10px;
-  margin-bottom: 22px;
+}
+
+.custom-count-field {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.custom-count-field input {
+  width: 7rem;
+  max-width: 32%;
+  min-height: 48px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.session-settings #startButton {
+  margin-top: 22px;
 }
 
 .count-option,
@@ -370,10 +392,21 @@ h2 {
 }
 
 .count-option {
+  grid-column: span 2;
   border: 1px solid var(--line);
   background: rgba(255, 255, 255, 0.72);
   color: var(--text);
   font-weight: 720;
+}
+
+.count-option-wide {
+  grid-column: span 5;
+}
+
+.count-option:disabled {
+  opacity: 0.55;
+  cursor: default;
+  transform: none;
 }
 
 .count-option.is-selected,
@@ -937,7 +970,6 @@ body.is-studying .app-shell {
   }
 
   .count-picker {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 7px;
   }
 
@@ -1163,7 +1195,8 @@ body.is-studying .image-quiz .image-word-choice { min-height: 48px; overflow-wra
 .choice-result:not(:empty) { display: block; margin-top: 6px; font-size: 0.78rem; font-weight: 650; }
 .image-choice .choice-result:not(:empty) { position: absolute; inset: auto 0 0; padding: 6px; background: rgba(255, 255, 255, 0.94); }
 .text-question-button { justify-self: center; min-height: 44px; padding: 8px 16px; color: var(--muted); background: transparent; border: 0; text-decoration: underline; text-underline-offset: 4px; font: inherit; }
-button:focus-visible {
+button:focus-visible,
+.custom-count-field input:focus-visible {
   outline: 3px solid var(--accent-dark);
   outline-offset: 3px;
 }

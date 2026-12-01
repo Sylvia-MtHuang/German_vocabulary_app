@@ -14,7 +14,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32.png">
     <link rel="shortcut icon" type="image/png" href="favicon.png">
     <link rel="manifest" href="site.webmanifest">
-    <link rel="stylesheet" href="styles.css?v=20261122-berkshire-swash">
+    <link rel="stylesheet" href="styles.css?v=20261201-session-count">
   </head>
   <body>
     <main class="app-shell">
@@ -59,6 +59,12 @@
               <button class="count-option" type="button" data-count="30" role="radio" aria-checked="false">30</button>
               <button class="count-option" type="button" data-count="40" role="radio" aria-checked="false">40</button>
               <button class="count-option" type="button" data-count="50" role="radio" aria-checked="false">50</button>
+              <button class="count-option count-option-wide" type="button" data-count="custom" role="radio" aria-checked="false" aria-controls="customCountField" data-i18n="Custom">Custom</button>
+              <button class="count-option count-option-wide" id="allCountOption" type="button" data-count="all" role="radio" aria-checked="false" data-i18n="All" disabled>All</button>
+            </div>
+            <div class="custom-count-field hidden" id="customCountField">
+              <label id="customCountLabel" for="customCount" data-i18n="Number of words">Number of words</label>
+              <input id="customCount" type="number" inputmode="numeric" min="1" step="1" required>
             </div>
             <button data-i18n="Start studying" id="startButton" class="primary-button" type="button">Start studying</button>
             <button data-i18n="Browse cards" id="browseButton" class="primary-button browse-button" type="button" disabled>Browse cards</button>
@@ -119,6 +125,6 @@
       </section>
     </main>
 
-    <script src="app.js?v=20261125-word-building"></script>
+    <script src="app.js?v=20261201-session-count"></script>
   </body>
 </html>
