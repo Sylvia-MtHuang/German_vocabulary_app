@@ -55,7 +55,7 @@ async function run() {
   const withAll = JSON.parse(vm.runInContext('JSON.stringify(withCustomAggregate(normalized))', context));
   assert.equal(withAll.filter(book => book.id === 'custom-all').length, 1);
   assert.equal(withAll[0].aggregate, true);
-  assert.equal(withAll[0].cardCount, 337);
+  assert.equal(withAll[0].cardCount, 408);
 
   context.units = [
     {id: 'custom-alpha', title: 'Alpha', group: 'custom', text: 'die Bank | bench | Die Bank ist frei. | The bench is free.'},
@@ -127,7 +127,11 @@ async function run() {
   assert.match(englishMarkup, /data-custom-wordbook-id="custom-all"/);
   assert.match(englishMarkup, /aria-current="true"/);
   assert.match(englishMarkup, />Study all</);
-  assert.match(englishMarkup, /337 cards/);
+  assert.match(englishMarkup, /408 cards/);
+  assert.match(englishMarkup, /71 cards/);
+  assert.equal((englishMarkup.match(/data-custom-wordbook-id="aspekte-neu-b2-kapitel-06"/g) || []).length, 1);
+  const pickerMarkup = vm.runInContext('syncWordbookPicker(); wordbookPicker.innerHTML;', context);
+  assert.doesNotMatch(pickerMarkup, /data-wordbook-id="aspekte-neu-b2-kapitel-06"/);
   assert.match(englishMarkup, /27 cards/);
   assert.match(englishMarkup, /57 cards/);
   assert.match(englishMarkup, /52 cards/);
