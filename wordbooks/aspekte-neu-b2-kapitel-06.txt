@@ -1,0 +1,113 @@
+# Aspekte neu B2 – Lehr- und Arbeitsbuch, Teil 2
+# Kapitel 6 – Wortschatz (S. 100–101)
+
+# Modul 1 – Fit für den Onlineeinkauf (S. 100)
+# die Auswahl
+die Auswahl (Sg.) | selection; choice | Die Auswahl an günstigen Kopfhörern war überraschend gross. | The selection of affordable headphones was surprisingly large. |  | assets/vocab-images/custom-die-auswahl-aspekte-neu-b2-kapitel-06.png |  | 选择；可供选择的范围 | 平价耳机的选择出乎意料地多。
+# die Bequemlichkeit
+die Bequemlichkeit (Sg.) | convenience; comfort | Viele bestellen aus Bequemlichkeit im Internet. | Many people order online for convenience. |  | assets/vocab-images/custom-die-bequemlichkeit-aspekte-neu-b2-kapitel-06.png |  | 便利；舒适 | 很多人图方便，在网上下单。
+das Benutzerkonto | user account | Für die Bestellung müssen Sie ein Benutzerkonto anlegen. | You need to create a user account to place the order. | der Benutzer = user; das Konto = account | assets/vocab-images/custom-das-benutzerkonto-aspekte-neu-b2-kapitel-06-web-v2.png | die Benutzerkonten | 用户账户 | 您需要先创建用户账户才能下单。
+# der Datenschutz
+der Datenschutz (Sg.) | data protection | Der Anbieter muss beim Datenschutz klare Regeln einhalten. | The provider must follow clear rules on data protection. | die Daten = data; der Schutz = protection | assets/vocab-images/custom-der-datenschutz-aspekte-neu-b2-kapitel-06.png |  | 数据保护；隐私保护 | 服务商在数据保护方面必须遵守明确的规定。
+# der Konsument / die Konsumentin, die Konsumenten / die Konsumentinnen
+der Konsument | consumer | Der Konsument vergleicht im Laden zwei ähnliche Produkte. | The consumer compares two similar products in the shop. |  | assets/vocab-images/custom-der-konsument-aspekte-neu-b2-kapitel-06.png | die Konsumenten | 男消费者 | 这名男消费者在店里比较两款相似的商品。
+# der Konsument / die Konsumentin, die Konsumenten / die Konsumentinnen
+die Konsumentin | consumer | Die Konsumentin prüft vor dem Kauf die Rückgabebedingungen. | The consumer checks the return conditions before buying. |  | assets/vocab-images/custom-die-konsumentin-aspekte-neu-b2-kapitel-06.png | die Konsumentinnen | 女消费者 | 这名女消费者在购买前查看退货条件。
+die Kontodaten (Pl.) | bank account details | Geben Sie Ihre Kontodaten nur über eine sichere Verbindung ein. | Enter your bank account details only over a secure connection. | das Konto = bank account; die Daten = data | assets/vocab-images/custom-die-kontodaten-aspekte-neu-b2-kapitel-06.png |  | 银行账户信息 | 请仅通过安全连接输入银行账户信息。
+# der Kreditkartenbetrug
+der Kreditkartenbetrug (Sg.) | credit card fraud | Die Bank bemerkte den Kreditkartenbetrug und sperrte die Karte. | The bank detected the credit card fraud and blocked the card. | die Kreditkarte = credit card; der Betrug = fraud | assets/vocab-images/custom-der-kreditkartenbetrug-aspekte-neu-b2-kapitel-06.png |  | 信用卡诈骗 | 银行发现了信用卡诈骗，并冻结了这张卡。
+die Lieferzeit | delivery time | Wegen des Feiertags verlängert sich die Lieferzeit um zwei Tage. | The public holiday adds two days to the delivery time. | liefern = to deliver; die Zeit = time | assets/vocab-images/custom-die-lieferzeit-aspekte-neu-b2-kapitel-06.png | die Lieferzeiten | 交货时间；配送时长 | 因为节假日，配送时间延长两天。
+der Mindestbestellwert | minimum order value | Der Mindestbestellwert beträgt zwanzig Franken. | The minimum order value is twenty francs. | Mindest- = minimum; die Bestellung = order; der Wert = value | assets/vocab-images/custom-der-mindestbestellwert-aspekte-neu-b2-kapitel-06-v2.png |  | 最低订单金额 | 最低订单金额为二十瑞郎。
+das Passwort | password | Wählen Sie für jedes Konto ein anderes Passwort. | Choose a different password for each account. |  | assets/vocab-images/custom-das-passwort-aspekte-neu-b2-kapitel-06-web-v2.png | die Passwörter | 密码 | 请为每个账户设置不同的密码。
+der Preisvergleich | price comparison | Ein Preisvergleich lohnt sich besonders bei teuren Geräten. | Comparing prices is particularly worthwhile for expensive devices. | der Preis = price; der Vergleich = comparison | assets/vocab-images/custom-der-preisvergleich-aspekte-neu-b2-kapitel-06.png | die Preisvergleiche | 价格比较；比价 | 购买昂贵的设备时，比价尤其值得。
+die Produktbeschreibung | product description | Laut Produktbeschreibung ist die Jacke wasserdicht. | According to the product description, the jacket is waterproof. | das Produkt = product; die Beschreibung = description | assets/vocab-images/custom-die-produktbeschreibung-aspekte-neu-b2-kapitel-06.png | die Produktbeschreibungen | 产品描述 | 根据产品描述，这件夹克能防水。
+der Rechnungsbetrag | invoice amount | Bitte überprüfen Sie den Rechnungsbetrag vor der Überweisung. | Please check the invoice amount before making the transfer. | die Rechnung = invoice; der Betrag = amount | assets/vocab-images/custom-der-rechnungsbetrag-aspekte-neu-b2-kapitel-06.png | die Rechnungsbeträge | 账单金额；应付金额 | 请在转账前核对账单金额。
+die Versandkosten (Pl.) | shipping costs | Die Versandkosten werden erst an der Kasse angezeigt. | The shipping costs are shown only at checkout. | der Versand = shipping; die Kosten = costs | assets/vocab-images/custom-die-versandkosten-aspekte-neu-b2-kapitel-06.png |  | 运费；配送费用 | 运费到结账时才会显示。
+die Verschlüsselung | encryption | Die Verschlüsselung schützt vertrauliche Nachrichten. | Encryption protects confidential messages. | verschlüsseln = to encrypt; der Schlüssel = key | assets/vocab-images/custom-die-verschluesselung-aspekte-neu-b2-kapitel-06.png | die Verschlüsselungen | 加密 | 加密能保护机密消息。
+das Virenschutzprogramm | antivirus software | Das Virenschutzprogramm prüft neue Dateien automatisch. | The antivirus program scans new files automatically. | der Virenschutz = antivirus protection; das Programm = program | assets/vocab-images/custom-das-virenschutzprogramm-aspekte-neu-b2-kapitel-06.png | die Virenschutzprogramme | 杀毒软件；防病毒程序 | 杀毒软件会自动扫描新文件。
+# das/der Virus, die Viren
+das Virus | virus | Ein Virus kann die Dateien auf dem Computer beschädigen. | A virus can damage the files on the computer. | Merken = Both der Virus and das Virus are correct. | assets/vocab-images/custom-das-virus-aspekte-neu-b2-kapitel-06.png | die Viren | 病毒 | 电脑病毒可能损坏计算机上的文件。
+# widerrufen (widerruft, widerrief, hat widerrufen)
+widerrufen | revoke; withdraw; cancel | Sie können den Vertrag innerhalb der angegebenen Frist widerrufen. | You can cancel the contract within the stated period. |  | assets/vocab-images/custom-widerrufen-aspekte-neu-b2-kapitel-06.png |  | 撤回；撤销 | 您可以在规定期限内撤销合同。
+
+# Modul 2 – Fit am Telefon (S. 100)
+ausführlich | detailed; in detail | Die Mitarbeiterin hat mir die einzelnen Schritte ausführlich erklärt. | The employee explained each step to me in detail. |  | assets/vocab-images/custom-ausfuehrlich-aspekte-neu-b2-kapitel-06.png |  | 详细的；详尽地 | 工作人员向我详细解释了每个步骤。
+bezüglich | regarding; concerning | Bezüglich Ihrer Bestellung hätte ich noch eine Frage. | I have another question regarding your order. |  | assets/vocab-images/custom-bezueglich-aspekte-neu-b2-kapitel-06.png |  | 关于；就……而言 | 关于您的订单，我还有一个问题。
+die Durchwahl | telephone extension; direct-dial number | Wählen Sie die Durchwahl, um die Abteilung direkt zu erreichen. | Dial the extension to reach the department directly. |  | assets/vocab-images/custom-die-durchwahl-aspekte-neu-b2-kapitel-06.png | die Durchwahlen | 电话分机号码；直拨号码 | 拨打分机号即可直接联系该部门。
+das Hintergrundgeräusch | background noise | Das Hintergrundgeräusch erschwerte das Gespräch am Telefon. | The background noise made the phone conversation difficult. | der Hintergrund = background; das Geräusch = noise | assets/vocab-images/custom-das-hintergrundgeraeusch-aspekte-neu-b2-kapitel-06.png | die Hintergrundgeräusche | 背景噪音 | 背景噪音给电话交谈造成了困难。
+unverbindlich | non-binding; without obligation | Sie können sich unverbindlich beraten lassen. | You can get advice without any obligation. |  | assets/vocab-images/custom-unverbindlich-aspekte-neu-b2-kapitel-06.png |  | 无约束力的；不具约束性的 | 您可以先咨询，无需作出任何承诺。
+sich vergewissern | make sure; ascertain | Ich möchte mich vergewissern, dass ich die Adresse richtig notiert habe. | I want to make sure I wrote down the address correctly. |  | assets/vocab-images/custom-sich-vergewissern-aspekte-neu-b2-kapitel-06.png |  | 确认；确保 | 我想确认自己记下的地址是对的。
+# vermeiden (vermeidet, vermied, hat vermieden)
+vermeiden | avoid | Mit einem Headset lassen sich Missverständnisse vermeiden. | A headset can help avoid misunderstandings. |  | assets/vocab-images/custom-vermeiden-aspekte-neu-b2-kapitel-06.png |  | 避免 | 使用耳麦可以帮助避免误解。
+
+# Modul 3 – Fit für die Kollegen (S. 100)
+# das Arbeitsklima
+das Arbeitsklima (Sg.) | working atmosphere; work climate | Offene Gespräche verbessern das Arbeitsklima. | Open conversations improve the working atmosphere. | die Arbeit = work; das Klima = climate / atmosphere | assets/vocab-images/custom-das-arbeitsklima-aspekte-neu-b2-kapitel-06-v2.png |  | 工作氛围 | 坦诚沟通能改善工作氛围。
+die Auswirkung | effect; impact | Die Umstellung hatte positive Auswirkungen auf die Zusammenarbeit. | The change had positive effects on teamwork. |  | assets/vocab-images/custom-die-auswirkung-aspekte-neu-b2-kapitel-06.png | die Auswirkungen | 影响；后果 | 这一调整对团队合作产生了积极影响。
+# befehlen (befiehlt, befahl, hat befohlen)
+befehlen | order; command | Der Einsatzleiter befahl dem Team, das Gebäude zu verlassen. | The incident commander ordered the team to leave the building. |  | assets/vocab-images/custom-befehlen-aspekte-neu-b2-kapitel-06.png |  | 命令；下令 | 现场负责人命令队员撤离大楼。
+# das Benehmen
+das Benehmen (Sg.) | behaviour; manners | Ihr höfliches Benehmen fiel beim Treffen positiv auf. | Her polite manners made a good impression at the meeting. |  | assets/vocab-images/custom-das-benehmen-aspekte-neu-b2-kapitel-06.png |  | 举止；行为；礼仪 | 她在会面中的礼貌举止给人留下了好印象。
+# die Bereitschaft
+die Bereitschaft (Sg.) | willingness; readiness | Sie zeigte die Bereitschaft, zusätzliche Aufgaben zu übernehmen. | She showed a willingness to take on additional tasks. |  | assets/vocab-images/custom-die-bereitschaft-aspekte-neu-b2-kapitel-06.png |  | 意愿；准备就绪 | 她表示愿意承担额外的任务。
+bestimmen | determine; decide | Das Team bestimmt gemeinsam, wann das Projekt beginnt. | The team decides together when the project starts. |  | assets/vocab-images/custom-bestimmen-aspekte-neu-b2-kapitel-06.png |  | 决定；确定 | 团队共同决定项目何时开始。
+bewirken | bring about; cause | Schon kleine Änderungen können viel bewirken. | Even small changes can make a big difference. |  | assets/vocab-images/custom-bewirken-aspekte-neu-b2-kapitel-06.png |  | 促成；引起 | 即使是小小的改变，也能产生很大的作用。
+gestalten | shape; design | Die Mitarbeitenden dürfen ihren Arbeitsplatz selbst gestalten. | Staff can design their own workspace. |  | assets/vocab-images/custom-gestalten-aspekte-neu-b2-kapitel-06.png |  | 塑造；设计；安排 | 员工可以自己布置工作空间。
+# hervorheben (hebt hervor, hob hervor, hat hervorgehoben)
+hervorheben | emphasise; highlight | Im Bericht hebt sie die wichtigsten Ergebnisse hervor. | She highlights the key findings in the report. |  | assets/vocab-images/custom-hervorheben-aspekte-neu-b2-kapitel-06.png |  | 强调；突出 | 她在报告中突出了最重要的结果。
+klagen | complain | Einige Kollegen klagen über zu viele Sitzungen. | Some colleagues complain about having too many meetings. |  | assets/vocab-images/custom-klagen-aspekte-neu-b2-kapitel-06.png |  | 抱怨；诉苦 | 有些同事抱怨会议太多。
+# die Kommunikationsfähigkeit
+die Kommunikationsfähigkeit (Sg.) | communication skills | Für diese Stelle ist Kommunikationsfähigkeit besonders wichtig. | Communication skills are particularly important for this position. | die Kommunikation = communication; die Fähigkeit = ability | assets/vocab-images/custom-die-kommunikationsfaehigkeit-aspekte-neu-b2-kapitel-06.png |  | 沟通能力 | 这个岗位尤其看重沟通能力。
+das Konfliktpotenzial | potential for conflict | Unklare Zuständigkeiten erhöhen das Konfliktpotenzial im Team. | Unclear responsibilities increase the potential for conflict within the team. | der Konflikt = conflict; das Potenzial = potential | assets/vocab-images/custom-das-konfliktpotenzial-aspekte-neu-b2-kapitel-06.png | die Konfliktpotenziale | 冲突的可能性；潜在冲突风险 | 职责不清会增加团队产生冲突的可能性。
+# die Kritikfähigkeit
+die Kritikfähigkeit (Sg.) | ability to handle criticism constructively | Kritikfähigkeit zeigt sich darin, wie man auf Rückmeldungen reagiert. | The ability to handle criticism shows in how you respond to feedback. | die Kritik = criticism; die Fähigkeit = ability | assets/vocab-images/custom-die-kritikfaehigkeit-aspekte-neu-b2-kapitel-06.png |  | 接受及建设性处理批评的能力 | 一个人如何回应反馈，能体现其接受批评的能力。
+menschlich | human; humane | Dass du nervös bist, ist ganz menschlich. | It is only human to feel nervous. |  | assets/vocab-images/custom-menschlich-aspekte-neu-b2-kapitel-06.png |  | 人的；有人情味的 | 你感到紧张是很正常的。
+schätzen | appreciate; value; estimate | Ich schätze deine ehrliche Rückmeldung. | I appreciate your honest feedback. |  | assets/vocab-images/custom-schaetzen-aspekte-neu-b2-kapitel-06.png |  | 欣赏；重视；估计 | 我很重视你坦诚的反馈。
+# die Teamfähigkeit
+die Teamfähigkeit (Sg.) | teamwork skills | Bei gemeinsamen Projekten ist Teamfähigkeit gefragt. | Joint projects call for teamwork skills. | das Team = team; die Fähigkeit = ability | assets/vocab-images/custom-die-teamfaehigkeit-aspekte-neu-b2-kapitel-06.png |  | 团队合作能力 | 共同完成项目需要团队合作能力。
+unangemessen | inappropriate; unsuitable | Sein Kommentar war in dieser Situation unangemessen. | His comment was inappropriate in that situation. |  | assets/vocab-images/custom-unangemessen-aspekte-neu-b2-kapitel-06.png |  | 不恰当的；不合适的 | 在这种情况下，他的评论不合适。
+undenkbar | unthinkable; inconceivable | Ohne das Internet wäre diese Zusammenarbeit undenkbar. | Without the internet, this collaboration would be unthinkable. |  | assets/vocab-images/custom-undenkbar-aspekte-neu-b2-kapitel-06-v2.png |  | 不可想象的 | 离开互联网，这种协作简直不可想象。
+# die Wertschätzung
+die Wertschätzung (Sg.) | appreciation; recognition | Ein persönliches Dankeschön ist ein Zeichen der Wertschätzung. | A personal thank-you is a sign of appreciation. | der Wert = value; schätzen = to appreciate / value | assets/vocab-images/custom-die-wertschaetzung-aspekte-neu-b2-kapitel-06.png |  | 欣赏；认可；尊重 | 亲自道谢是表达认可和感谢的一种方式。
+wohlwollend | benevolent; well-disposed | Die Kollegin reagierte wohlwollend auf den noch unfertigen Vorschlag. | The colleague responded kindly to the unfinished proposal. |  | assets/vocab-images/custom-wohlwollend-aspekte-neu-b2-kapitel-06.png |  | 善意的；友善的 | 面对还未完善的提案，那位同事作出了善意的回应。
+würdigen | acknowledge; appreciate; recognise | Die Chefin würdigte die Leistung des ganzen Teams. | The manager recognised the whole team's achievement. |  | assets/vocab-images/custom-wuerdigen-aspekte-neu-b2-kapitel-06.png |  | 肯定；认可；给予应有的评价 | 主管肯定了整个团队的成绩。
+
+# Modul 4 – Fit für die Prüfung (S. 101)
+# angeben (gibt an, gab an, hat angegeben)
+angeben | state; specify; show off | Bitte geben Sie bei der Anmeldung Ihre Telefonnummer an. | Please provide your telephone number when registering. |  | assets/vocab-images/custom-angeben-aspekte-neu-b2-kapitel-06.png |  | 提供信息；说明；炫耀 | 请在报名时填写电话号码。
+# bestehen (besteht, bestand, hat bestanden)
+bestehen | pass (an exam); exist | Sie hat die B2-Prüfung beim ersten Versuch bestanden. | She passed the B2 exam on her first attempt. |  | assets/vocab-images/custom-bestehen-aspekte-neu-b2-kapitel-06.png |  | 通过（考试）；存在 | 她第一次参加 B2 考试就通过了。
+eingrenzen | narrow down; delimit | Wir müssen das Thema eingrenzen, damit es überschaubar bleibt. | We need to narrow down the topic to keep it manageable. |  | assets/vocab-images/custom-eingrenzen-aspekte-neu-b2-kapitel-06.png |  | 缩小范围；限定 | 我们得缩小主题范围，才能更好地把握。
+einteilen | divide; allocate; organise | Vor der Prüfung teile ich mir die Lernzeit gut ein. | I organise my study time carefully before the exam. |  | assets/vocab-images/custom-einteilen-aspekte-neu-b2-kapitel-06.png |  | 划分；分配；安排 | 考试前，我会合理分配复习时间。
+# meiden (meidet, mied, hat gemieden)
+meiden | avoid; stay away from | Vor der Prüfung meidet sie laute Orte. | She stays away from noisy places before the exam. |  | assets/vocab-images/custom-meiden-aspekte-neu-b2-kapitel-06.png |  | 避开；避免 | 考试前，她尽量避开嘈杂的地方。
+# die Prüfungsangst
+die Prüfungsangst (Sg.) | exam anxiety; test anxiety | Wegen ihrer Prüfungsangst schlief sie in der Nacht kaum. | Her exam anxiety kept her from sleeping much that night. | die Prüfung = exam; die Angst = fear / anxiety | assets/vocab-images/custom-die-pruefungsangst-aspekte-neu-b2-kapitel-06.png |  | 考试焦虑；考试恐惧 | 因为考试焦虑，她那晚几乎没睡。
+schlimmstenfalls | in the worst case | Schlimmstenfalls müssen wir die Prüfung wiederholen. | In the worst case, we will have to retake the exam. |  | assets/vocab-images/custom-schlimmstenfalls-aspekte-neu-b2-kapitel-06.png |  | 在最坏的情况下 | 最坏的情况是我们得重考。
+# der Stoff
+der Stoff (Sg.) | study material; subject matter; material | Wir wiederholen am Wochenende den Stoff der letzten Wochen. | We are reviewing the material from the past few weeks over the weekend. |  | assets/vocab-images/custom-der-stoff-aspekte-neu-b2-kapitel-06.png |  | 学习内容；教材内容；材料 | 周末我们要复习过去几周学过的内容。
+verunsichern | unsettle; make someone feel insecure | Die widersprüchlichen Hinweise haben mich verunsichert. | The conflicting instructions made me unsure what to do. |  | assets/vocab-images/custom-verunsichern-aspekte-neu-b2-kapitel-06.png |  | 使不安；使失去信心 | 互相矛盾的提示让我不知所措。
+
+# Wichtige Wortverbindungen (S. 101)
+einen Betrag erstatten | refund an amount | Der Händler hat mir den Betrag vollständig erstattet. | The retailer refunded the full amount to me. |  | assets/vocab-images/custom-einen-betrag-erstatten-aspekte-neu-b2-kapitel-06.png |  | 退还一笔款项 | 商家把这笔款项全额退还给了我。
+# sich Mühe geben (gibt, gab, hat gegeben)
+sich Mühe geben | make an effort | Ich habe mir Mühe gegeben, alle Fragen zu beantworten. | I made an effort to answer all the questions. |  | assets/vocab-images/custom-sich-muehe-geben-aspekte-neu-b2-kapitel-06.png |  | 努力；尽力 | 我尽力回答了所有问题。
+# eine Nachricht hinterlassen (hinterlässt, hinterliess, hat hinterlassen)
+eine Nachricht hinterlassen | leave a message | Wenn niemand abnimmt, können Sie eine Nachricht hinterlassen. | If no one picks up, you can leave a message. |  | assets/vocab-images/custom-eine-nachricht-hinterlassen-aspekte-neu-b2-kapitel-06.png |  | 留言；留下消息 | 如果没人接电话，您可以留言。
+sich eine Pause gönnen | allow oneself a break; treat oneself to a break | Nach zwei Stunden Lernen gönne ich mir eine Pause. | After two hours of studying, I let myself take a break. |  | assets/vocab-images/custom-sich-eine-pause-goennen-aspekte-neu-b2-kapitel-06.png |  | 让自己休息一下 | 学了两个小时后，我让自己休息一下。
+# etw. positiv entgegensehen (sieht entgegen, sah entgegen, hat entgegengesehen)
+etw. positiv entgegensehen | look ahead to something with optimism | Trotz der Aufregung sehe ich der Prüfung positiv entgegen. | Despite the nerves, I am looking ahead to the exam with optimism. |  | assets/vocab-images/custom-etw-positiv-entgegensehen-aspekte-neu-b2-kapitel-06.png |  | 乐观地面对或期待某事 | 虽然有些紧张，我仍然以乐观的心态迎接考试。
+mit Problemen verbunden sein | be associated with problems | Die Umstellung kann mit technischen Problemen verbunden sein. | The changeover can come with technical problems. |  | assets/vocab-images/custom-mit-problemen-verbunden-sein-aspekte-neu-b2-kapitel-06.png |  | 伴随着问题；涉及困难 | 系统切换可能伴随技术问题。
+# durch eine Prüfung fallen (fällt, fiel, ist gefallen)
+durch eine Prüfung fallen | fail an exam | Er ist durch die Prüfung gefallen und meldet sich erneut an. | He failed the exam and is registering again. |  | assets/vocab-images/custom-durch-eine-pruefung-fallen-aspekte-neu-b2-kapitel-06.png |  | 考试不及格 | 他考试没通过，正在重新报名。
+# jmd. Respekt entgegenbringen (bringt entgegen, brachte entgegen, hat entgegengebracht)
+jmd. Respekt entgegenbringen | show someone respect | Gute Führungskräfte bringen allen Mitarbeitenden Respekt entgegen. | Good leaders show respect to all staff. |  | assets/vocab-images/custom-jmd-respekt-entgegenbringen-aspekte-neu-b2-kapitel-06.png |  | 对某人表示尊重 | 好的领导者会尊重每一位员工。
+einen Schaden ersetzen | compensate for damage | Die Versicherung ersetzt den entstandenen Schaden. | The insurer compensates for the damage that occurred. |  | assets/vocab-images/custom-einen-schaden-ersetzen-aspekte-neu-b2-kapitel-06.png |  | 赔偿损失 | 保险公司会赔偿由此造成的损失。
+sich einen Überblick verschaffen über | get an overview of | Zuerst verschaffe ich mir einen Überblick über die Themen. | First I get an overview of the topics. |  | assets/vocab-images/custom-sich-einen-ueberblick-verschaffen-ueber-aspekte-neu-b2-kapitel-06.png |  | 对……获得总体了解 | 我先对这些主题作一个整体了解。
+# sich verbinden lassen mit (lässt, liess, hat sich … lassen)
+sich verbinden lassen mit | ask to be connected to | Ich habe mich mit der Buchhaltung verbinden lassen. | I asked to be put through to the accounting department. |  | assets/vocab-images/custom-sich-verbinden-lassen-mit-aspekte-neu-b2-kapitel-06.png |  | 请人把电话转接给…… | 我请接线员把电话转到财务部。
+falsch verbunden sein | be connected to the wrong person or number | Entschuldigung, da bin ich wohl falsch verbunden. | Excuse me, I think I have been put through to the wrong person. |  | assets/vocab-images/custom-falsch-verbunden-sein-aspekte-neu-b2-kapitel-06.png |  | 电话接错了 | 不好意思，我好像接错了。
+jmd. etw. zur Verfügung stellen | provide someone with something; make something available to someone | Die Firma stellt den Mitarbeitenden Laptops zur Verfügung. | The company provides laptops for its staff. |  | assets/vocab-images/custom-jmd-etw-zur-verfuegung-stellen-aspekte-neu-b2-kapitel-06.png |  | 向某人提供某物；供某人使用 | 公司为员工提供笔记本电脑。
+# verloren gehen (geht, ging, ist gegangen)
+verloren gehen | get lost; be lost | Beim Umzug ist ein Karton verloren gegangen. | A box went missing during the move. |  | assets/vocab-images/custom-verloren-gehen-aspekte-neu-b2-kapitel-06.png |  | 丢失；遗失 | 搬家时有一个纸箱丢了。
+jmd./etw. den Vorzug geben | give preference to someone or something; prefer | Beim Einkauf gebe ich regionalen Produkten den Vorzug. | When shopping, I give preference to regional products. |  | assets/vocab-images/custom-jmd-etw-den-vorzug-geben-aspekte-neu-b2-kapitel-06.png |  | 优先选择某人或某物；更偏爱…… | 购物时，我会优先选购本地产品。
