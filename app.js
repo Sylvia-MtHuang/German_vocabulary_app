@@ -2389,6 +2389,15 @@ function syncCountPicker() {
 
 function updateCountLimit() {
   const count = WORDS.length;
+  if (count && typeof state.selectedCount === "number" && state.selectedCount > count) {
+    state.selectedCount = "all";
+    saveState();
+  }
+  countPicker.querySelectorAll(".count-option[data-count]").forEach((option) => {
+    const value = Number(option.dataset.count);
+    if (Number.isFinite(value) && value > 0) option.disabled = !count || value > count;
+  });
+  syncCountPicker();
   allCountOption.disabled = count === 0;
   setText(allCountOption, count ? "All ({count})" : "All", {count});
   customCountInput.max = String(count);

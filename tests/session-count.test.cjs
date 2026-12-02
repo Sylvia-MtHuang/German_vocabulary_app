@@ -6,6 +6,27 @@ const {test} = require("node:test");
 const source = fs.readFileSync("app.js", "utf8")
   .replace(/loadVoices\(\);\s*syncCountPicker\(\);\s*loadVocabulary\(\);\s*$/, "");
 
+test("preset counts follow the loaded wordbook size", () => {
+  const options = ["10", "20", "30", "40", "50", "custom", "all"].map(count => ({
+    dataset: {count}, classList: {toggle() {}}, setAttribute() {}, disabled: false
+  }));
+  const element = {
+    addEventListener() {}, querySelectorAll: () => options,
+    classList: {toggle() {}}, setAttribute() {}, dataset: {}
+  };
+  const context = vm.createContext({
+    document: {querySelector: () => element},
+    localStorage: {getItem: () => null, setItem() {}}
+  });
+  vm.runInContext(source, context);
+  vm.runInContext('WORDS = Array(42).fill({}); state.selectedCount = 50; updateCountLimit();', context);
+  assert.equal(options[4].disabled, true);
+  assert.equal(options[3].disabled, false);
+  assert.equal(vm.runInContext('state.selectedCount', context), 'all');
+  vm.runInContext('WORDS = Array(71).fill({}); updateCountLimit();', context);
+  assert.equal(options[4].disabled, false);
+});
+
 test("session counts apply to the selected wordbook and to both study modes", () => {
   const element = {
     addEventListener() {},
