@@ -110,6 +110,34 @@ p {
   line-height: 1.4;
 }
 
+.design-story-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  color: var(--accent-dark);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.design-story-link [lang] {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.design-story-link:focus-visible {
+  outline: 2px solid var(--accent-dark);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+html[lang="en"] .design-story-link [lang="zh-CN"],
+html[lang="zh-CN"] .design-story-link [lang="en"],
+body:has(#setupView.hidden) .design-story-link {
+  display: none;
+}
+
 body.is-studying .app-title {
   font-size: 2rem;
 }
